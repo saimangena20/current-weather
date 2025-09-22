@@ -1,0 +1,247 @@
+@import url('https://fonts.googleapis.com/css2?family=Alef&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@300&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Baloo+Tamma+2&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+h1{
+    font-size: 4rem;
+    height:150px;
+    padding: 30px;
+    color: rgba(53, 23, 70, 0.582);
+    font-family: 'Baloo Tamma 2', cursive;
+}
+body{
+    text-align: center;
+    font-size: 1.3rem;
+    background: #e0e5ec;
+}
+
+ul{
+    list-style-type:none
+}
+form{
+    font-size: 1.5rem;
+    line-height: 70px;
+    color: rgb(41, 48, 99);
+    font-family: 'Baloo Tamma 2', cursive;
+    margin-bottom: 45px;
+}
+
+input[type="text"]{
+    font-family: 'Alef', sans-serif;
+    color: rgb(70, 71, 78);
+    text-align: center;
+    height: 45px;
+    width: 250px;
+    margin: 10px;
+    font-size: 1.1rem;
+    background: none;
+    border-radius: 30px;
+    box-shadow:
+   -7px -7px 20px 0px #fff9,
+   -4px -4px 5px 0px #fff9,
+   7px 7px 20px 0px #0002,
+   4px 4px 5px 0px #0001,
+   inset 0px 0px 0px 0px #fff9,
+   inset 0px 0px 0px 0px #0001,
+   inset 0px 0px 0px 0px #fff9,        inset 0px 0px 0px 0px #0001;
+ transition:box-shadow 0.6s cubic-bezier(.79,.21,.06,.81);
+    outline: none;
+    border: none;
+}
+input[type="text"].visited{
+    outline: none;
+    background: none;
+}
+button{
+    font-family: 'Alef', sans-serif;
+    color: rgb(33, 82, 70);
+    width: 130px;
+    height: 40px;
+    font-size: 1.1rem;
+    margin: 20px;
+    background: none;
+    border-radius: 30px;
+    box-shadow:
+   -7px -7px 20px 0px #fff9,
+   -4px -4px 5px 0px #fff9,
+   7px 7px 20px 0px #0002,
+   4px 4px 5px 0px #0001,
+   inset 0px 0px 0px 0px #fff9,
+   inset 0px 0px 0px 0px #0001,
+   inset 0px 0px 0px 0px #fff9,        inset 0px 0px 0px 0px #0001;
+ transition:box-shadow 0.6s cubic-bezier(.79,.21,.06,.81);
+    outline: none;
+    border: none;
+}
+img{
+    height: 85px;
+    width: 85px;
+    margin: 20px;
+    padding: 10px;
+    border-radius: 50%;
+    box-shadow:
+   -7px -7px 20px 0px #fff9,
+   -4px -4px 5px 0px #fff9,
+   7px 7px 20px 0px #0002,
+   4px 4px 5px 0px #0001,
+   inset 0px 0px 0px 0px #fff9,
+   inset 0px 0px 0px 0px #0001,
+   inset 0px 0px 0px 0px #fff9,        inset 0px 0px 0px 0px #0001;
+ transition:box-shadow 0.6s cubic-bezier(.79,.21,.06,.81);
+}
+#loading {
+    font-family: 'Baloo Tamma 2', cursive;
+    opacity: 0;
+}
+
+#loading img {
+    height: 200px;
+    width: auto;
+    margin: 0px;
+    padding: 0px;
+    border-radius: 0%;
+    box-shadow: none;
+    transition:opacity 0.6s cubic-bezier(.79,.21,.06,.81);
+}
+
+h2{
+    margin: 20px;
+    font-family: 'Baloo Tamma 2', cursive;
+    color: rgba(53, 23, 70, 0.582);
+}
+
+.result-div{
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(12px);
+    border-radius: 30px;
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+    padding-top: 30px;
+    width: 600px;
+    margin: auto;
+    transition: background 0.3s;
+}
+
+/* 2025 Professional Color Palette */
+:root {
+    --primary-bg: #f5f7fa;
+    --primary-text: #2d3142;
+    --accent: #4f8a8b;
+    --secondary-bg: #e4e9f7;
+    --error: #ff4c4c;
+    --card-bg: #ffffff;
+    --shadow: 0 4px 24px rgba(79, 138, 139, 0.08);
+}
+
+body {
+    background: linear-gradient(135deg, var(--primary-bg) 60%, var(--secondary-bg) 100%);
+    color: var(--primary-text);
+    transition: background 0.5s, color 0.3s;
+}
+
+/* Dark Mode */
+body.dark-mode {
+    background: linear-gradient(135deg, #232946 60%, #121629 100%);
+    --primary-text: #f7f7fa;      /* much lighter for contrast */
+    --accent: #4f8a8b;
+    --secondary-bg: #121629;
+    --card-bg: #232946;
+}
+
+.result-div {
+    background: var(--card-bg);
+    box-shadow: var(--shadow);
+}
+
+/* Accent for buttons */
+button {
+    background: var(--accent);
+    color: #fff;
+    border: none;
+    box-shadow: var(--shadow);
+    transition: background 0.3s, transform 0.2s;
+    cursor: pointer;
+    outline: none;
+}
+button:hover, button:focus {
+    background: #395b64;
+    transform: scale(1.05);
+    outline: 2px solid #eebbc3;
+}
+
+/* Error message styling */
+.error-message {
+    color: var(--error);
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+.current-list{
+    line-height: 35px;
+    margin: 20px;
+    margin-top: 0;
+    padding: 15px;
+    font-family: 'Alef', sans-serif;
+    color: rgb(33, 82, 70);
+
+}
+.airquality-list{
+    line-height: 35px;
+    margin: 20px;
+    padding: 15px;
+    font-family: 'Alef', sans-serif;
+    color: rgb(33, 82, 70);
+}
+.location-list{
+    line-height: 35px;
+    margin: 20px;
+    padding: 15px;
+    font-family: 'Alef', sans-serif;
+    color: rgb(33, 82, 70);
+}
+h1, h2, label, .current-list, .airquality-list, .location-list {
+    color: var(--primary-text);
+}
+
+/* Accessibility: focus outlines for all interactive elements */
+button:focus, input:focus, #darkModeToggle:focus {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+}
+
+@media(max-width:840px){
+    h1{
+        margin-top: 30px;
+        font-size: 3rem;
+        height: 100px;
+    }
+    form{
+        margin-top: 60px;
+    }
+}
+@media (max-width:390px){
+    h1{
+        font-size: 3.8rem;
+        letter-spacing: 2px;
+        line-height: 75px;
+        margin-bottom: 210px;
+        margin-top: 40px;
+
+    }
+    .result-div{
+        width: 300px;
+        font-size: 18px;
+    }
+    input[type="text"]{
+        width: 280px;
+        margin-bottom: 20px;
+    }
+    button{
+        width: 140px;
+    }
+}
+

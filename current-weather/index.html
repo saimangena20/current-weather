@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Current Weather</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Current Weather Conditions</h1>
+    <button id="darkModeToggle">🌙 Dark Mode</button>
+    <form>
+        <label for="cityName">Enter the City Name</label>
+        <input type="text" name="city" id="cityName"> <br>
+        <label for="aqi">Include Air Quality details</label>
+        <input type="checkbox" id="aqi">  <br>
+        <label for="unitToggle">Show temperature in Fahrenheit</label>
+        <input type="checkbox" id="unitToggle">
+        <button id='button'>Fetch</button>
+        <button id="myLocationBtn" type="button">📍 My Location</button>
+    </form>
+    <button id="saveFavoriteBtn" type="button">⭐ Save as Favorite</button>
+    <ul id="favoritesList"></ul>
+    <div id="loading">
+        <img src="./animation.gif" width="250" alt="loading">
+        <div>Loading...</div>
+    </div>
+    <section></section>
+
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="app.js"></script> 
+</body>
+</html>
